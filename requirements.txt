@@ -1,0 +1,7 @@
+ollama
+pymupdf
+transformers
+rouge-score
+pandas
+jupyter
+ipykernel

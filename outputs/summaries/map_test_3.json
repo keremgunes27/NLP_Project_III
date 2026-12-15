@@ -1,0 +1,17 @@
+[
+  {
+    "chunk_number": 1,
+    "summary": "This survey provides an overview of the evolution and recent advancements in large language models (LLMs), emphasizing their unique capabilities and impacts on the AI community. LLMs, which are pre-trained language models scaled to large parameter sizes, have shown significant improvements in solving complex tasks through emergent abilities not observed in smaller models. Key differences between LLMs and pre-trained language models (PLMs) include the former's surprising abilities, the need for human understanding and task formatting through prompting interfaces, and the integration of research and engineering in their development. The survey highlights the rapid progress of LLMs, exemplified by the release of ChatGPT and GPT-4, which have sparked discussions on artificial general intelligence (AGI). However, the underlying principles of LLMs remain largely unexplored, posing challenges in training and aligning these models with human values. The survey aims to serve as a resource for researchers and engineers by summarizing the recent advances, mainstream techniques, and open issues in LLM research.",
+    "processing_time": 28.44
+  },
+  {
+    "chunk_number": 2,
+    "summary": "This section of the research paper provides an overview of recent advancements in Large Language Models (LLMs), focusing on pre-training, adaptation, utilization, and capability evaluation. The paper emphasizes the importance of scaling laws in understanding the performance of LLMs, introducing two key scaling laws: the KM scaling law and the Chinchilla scaling law. The KM scaling law suggests a larger budget allocation to model size, while the Chinchilla scaling law proposes equal increases in model size and data size. The paper discusses the concept of emergent abilities, defined as abilities that arise in large models but not in smaller ones, highlighting in-context learning, instruction following, and step-by-step reasoning as typical emergent abilities. Additionally, the authors present a GitHub project website (https://github.com/RUCAIBox/LLMSurvey) to support the survey and provide a comprehensive reference for LLMs. The paper also addresses the practical challenges of scaling LLMs, such as data constraints and the potential for diminishing returns.",
+    "processing_time": 20.72
+  },
+  {
+    "chunk_number": 3,
+    "summary": "The research paper discusses the technical evolution and key findings in developing large language models (LLMs), focusing on the chain-of-thought (CoT) prompting strategy and the interplay between scaling laws and emergent abilities. CoT prompting enhances performance on complex reasoning tasks, particularly in models larger than 60B parameters, with varying effectiveness across tasks. The paper also explores the relationship between scaling laws and emergent abilities, suggesting that emergent abilities may arise from discontinuous evaluation metrics. Key techniques for LLMs include scaling, training with distributed algorithms, ability eliciting through task instructions, alignment tuning with reinforcement learning, and tools manipulation to leverage external resources. The GPT-series models, starting from GPT-1 and GPT-2, have evolved through increasing model size and optimizing for natural language tasks, with GPT-3 marking a significant capacity leap despite initial limitations. Overall, the paper highlights the complex interplay of technical advancements and scaling effects in driving the capabilities of LLMs.",
+    "processing_time": 19.81
+  }
+]
